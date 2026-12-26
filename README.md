@@ -30,4 +30,4 @@ Com `js/config.js` vazio, o caderno salva só no aparelho (localStorage). Preenc
 3. No GitHub, edite `js/config.js` e cole o endereço em `url` e a chave em `chave`. Nunca use a secret key nem a `service_role`.
 4. Em **Authentication > URL Configuration**: Site URL `https://lpsadm0-sys.github.io/Caderno-pcto/` e, em Redirect URLs, adicione `https://lpsadm0-sys.github.io/**`. Assim os links de confirmação e de senha nova voltam para o caderno.
 
-O código da sincronização está em `js/nuvem.js`. Cada conta grava uma linha por caderno na tabela `progresso`, e só o dono lê e grava a própria linha.
+O código da sincronização está em `js/nuvem.js`. Cada conta grava uma linha por caderno na tabela `progresso`, e só o dono lê e grava a própria linha..
